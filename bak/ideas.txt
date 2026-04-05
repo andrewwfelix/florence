@@ -1,0 +1,39 @@
+1. Architectural & Renaissance Landmarks
+Since you have a professional background in the AEC industry and a BFA, these sites offer deep technical and visual inspiration.
+
+Basilica di Santo Spirito: Designed by Brunelleschi, this church is a masterclass in Renaissance proportion and structural clarity.
+
+Ospedale degli Innocenti: Visit this to see the first example of Renaissance architecture; the museum also documents the building's historical evolution.
+
+The Vasari Corridor: Though often under renovation, the exterior views and the way it connects the Palazzo Vecchio to the Pitti Palace are a feat of 16th-century urban planning.
+
+2. Cycling & Outdoor Exploration
+As a Trek enthusiast and active cyclist, you might enjoy exploring the Tuscan terrain surrounding the city.
+
+Fiesole Climb: A classic route for local cyclists. It’s a steady ascent that rewards you with the best panoramic view of the Florence skyline.
+
+Parco delle Cascine: This is the city's largest public park. It’s flat and perfect for a casual ride along the Arno River if you aren't looking for a steep climb.
+
+Chianti Loop: For a longer weekend ride, head south into the Greve in Chianti region for rolling hills and world-class scenery.
+
+3. Classical Literature & History
+Given your deep focus on Homer and Carthaginian history, Florence has unique collections that bridge the gap between the Renaissance and Antiquity.
+
+National Archaeological Museum: This contains an incredible collection of Etruscan and Roman artifacts, including the Chimera of Arezzo, which aligns with your interest in ancient history.
+
+Laurentian Library (Biblioteca Medicea Laurenziana): Designed by Michelangelo, this library houses thousands of ancient manuscripts, providing a physical connection to the history of Western literature.
+
+Riccardi Medici Palace: The "Chapel of the Magi" frescoes offer a vibrant look at how the Renaissance viewed historical and biblical narratives.
+
+4. Modern Technical & Craft Spaces
+Because you appreciate clean design and technical refactoring, these spots highlight the precision of Italian craftsmanship.
+
+Officina Profumo-Farmaceutica di Santa Maria Novella: One of the oldest pharmacies in the world; the branding and interior design are a perfect study in high-end "visual sensibility".
+
+School of Leather (Scuola del Cuoio): Tucked behind the Basilica of Santa Croce, you can watch artisans maintain traditional technical skills in a modern professional environment.
+
+Museo Galileo: An essential stop for someone in the AEC industry; it houses early scientific instruments, maps, and telescopes that represent the "Astro-level" precision of their time.
+
+Quick Tip for your Astro Site: Since you are building out your Florence project, you could create a "Recommendations" collection in your src/content/ folder to programmatically generate these categories on your site.
+
+Would you like to know about specific bike rental shops in Florence that carry Trek or high-end road bikes?

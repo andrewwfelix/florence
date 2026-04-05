@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Firenze 2026 — A Curated Field Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Hero ── -->
+  <div class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-ornament">A curated field guide</div>
+    <h1>Firenze<em>2026</em></h1>
+    <div class="hero-divider"></div>
+    <p class="hero-sub">Dining, culture, cycling, and craft — the city through a discerning eye.</p>
+    <p class="hero-year">April — 2026</p>
+  </div>
+
+  <!-- ── Navigation ── -->
+  <nav class="nav-pills">
+    <button class="nav-pill active" onclick="showSection('dining', this)">Value Eats</button>
+    <button class="nav-pill" onclick="showSection('mustsee', this)">Must-See</button>
+    <button class="nav-pill" onclick="showSection('architecture', this)">Architecture</button>
+    <button class="nav-pill" onclick="showSection('cycling', this)">Cycling</button>
+    <button class="nav-pill" onclick="showSection('culture', this)">Literature & History</button>
+    <button class="nav-pill" onclick="showSection('craft', this)">Craft & Design</button>
+    <button class="nav-pill" onclick="showSection('tips', this)">Field Notes</button>
+  </nav>
+
+  <!-- ── Dining ── -->
+  <section class="section visible" id="dining">
+    <div class="section-label">Top-rated trattorias & pizzerias</div>
+    <h2 class="section-title">Value Eats</h2>
+    <p class="section-intro">Five establishments with 4.5+ ratings, all hitting the €20 sweet spot. Ordered by rating.</p>
+
+    <div class="dining-grid">
+
+      <div class="dining-card">
+        <div class="card-img-wrap">
+          <!-- PASTE image address for I' Girone De' Ghiotti here -->
+          <img src="" alt="I' Girone De' Ghiotti" onerror="this.style.display='none'" />
+          <span class="img-placeholder">I' Girone De' Ghiotti</span>
+        </div>
+        <div class="dining-card-name">I' Girone De' Ghiotti</div>
+        <div class="dining-rating">★ 4.9</div>
+        <div class="dining-price">€10 – €15 · Sandwiches & Street Food</div>
+        <div class="dining-desc">The highest-rated budget spot in the city. Artisanal schiacciata flatbread stuffed with paper-thin prosciutto, porchetta, and truffle cream — Florentine street food at its most legendary. Order at the counter, find a ledge, eat like a local.</div>
+        <div class="dining-tags">
+          <span class="tag tag-food">Schiacciata</span>
+          <span class="tag tag-food">Truffle Cream</span>
+          <span class="tag tag-vibe">Grab & Go</span>
+          <span class="tag tag-value">Under €15</span>
+        </div>
+      </div>
+
+      <div class="dining-card">
+        <div class="card-img-wrap">
+          <!-- PASTE image address for L'Antica Pizzeria Da Michele here -->
+          <img src="" alt="L'Antica Pizzeria Da Michele" onerror="this.style.display='none'" />
+          <span class="img-placeholder">L'Antica Pizzeria Da Michele</span>
+        </div>
+        <div class="dining-card-name">L'Antica Pizzeria Da Michele</div>
+        <div class="dining-rating">★ 4.8</div>
+        <div class="dining-price">€10 – €15 · Neapolitan Pizza</div>
+        <div class="dining-desc">The Florence outpost of the world-famous Naples institution. Margherita and Marinara only — soft, thin crust charred in a wood-fired oven. Near Mercato Centrale. Quality over quantity, always.</div>
+        <div class="dining-tags">
+          <span class="tag tag-food">Wood-fired</span>
+          <span class="tag tag-food">Margherita</span>
+          <span class="tag tag-vibe">Bright & Efficient</span>
+          <span class="tag tag-value">Pizza royalty</span>
+        </div>
+      </div>
+
+      <div class="dining-card">
+        <div class="card-img-wrap">
+          <!-- PASTE image address for Trattoria Da Rocco here -->
+          <img src="" alt="Trattoria Da Rocco" onerror="this.style.display='none'" />
+          <span class="img-placeholder">Trattoria Da Rocco</span>
+        </div>
+        <div class="dining-card-name">Trattoria Da Rocco</div>
+        <div class="dining-rating">★ 4.8</div>
+        <div class="dining-price">€15 – €20 · Trattoria</div>
+        <div class="dining-desc">Inside the Sant'Ambrogio Market — the definition of no-frills Florentine. Daily rotating menu of ribollita, trippa alla fiorentina, and handmade pasta. A full first course, second course, and carafe of house wine for around €20.</div>
+        <div class="dining-tags">
+          <span class="tag tag-food">Ribollita</span>
+          <span class="tag tag-food">Market-fresh</span>
+          <span class="tag tag-vibe">Communal Tables</span>
+          <span class="tag tag-value">Full meal ~€20</span>
+        </div>
+      </div>
+
+      <div class="dining-card">
+        <div class="card-img-wrap">
+          <!-- PASTE image address for Gustapizza here -->
+          <img src="" alt="Gustapizza" onerror="this.style.display='none'" />
+          <span class="img-placeholder">Gustapizza</span>
+        </div>
+        <div class="dining-card-name">Gustapizza</div>
+        <div class="dining-rating">★ 4.7</div>
+        <div class="dining-price">€8 – €13 · Pizza</div>
+        <div class="dining-desc">Oltrarno's best-value pizzeria. A slightly smaller, pillowy crust — saltier and softer than Roman styles. The namesake Gustapizza with arugula and cherry tomatoes is the move. If full inside, take your box to the steps of Santo Spirito.</div>
+        <div class="dining-tags">
+          <span class="tag tag-food">Pillowy Crust</span>
+          <span class="tag tag-food">Arugula pizza</span>
+          <span class="tag tag-vibe">Oltrarno</span>
+          <span class="tag tag-value">Under €13</span>
+        </div>
+      </div>
+
+      <div class="dining-card">
+        <div class="card-img-wrap">
+          <!-- PASTE image address for Osteria Di Rocco here -->
+          <img src="" alt="Osteria Di Rocco" onerror="this.style.display='none'" />
+          <span class="img-placeholder">Osteria Di Rocco</span>
+        </div>
+        <div class="dining-card-name">Osteria Di Rocco</div>
+        <div class="dining-rating">★ 4.6</div>
+        <div class="dining-price">€15 – €19 · Osteria</div>
+        <div class="dining-desc">A cozy sit-down osteria for a relaxed evening meal that still feels like a special occasion. The peposo (Florentine black pepper beef stew) and homemade lasagna are what reviewers keep returning for. A few outdoor tables for warm evenings.</div>
+        <div class="dining-tags">
+          <span class="tag tag-food">Peposo</span>
+          <span class="tag tag-food">Lasagna</span>
+          <span class="tag tag-vibe">Intimate</span>
+          <span class="tag tag-value">Evening dining</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Must-See ── -->
+  <section class="section" id="mustsee">
+    <div class="section-label">Non-negotiable</div>
+    <h2 class="section-title">Must-See</h2>
+    <p class="section-intro">Three institutions that define Florence. Book tickets in advance for all three — queues without reservations can run 2–3 hours.</p>
+
+    <div class="mustsee-grid">
+
+      <div class="mustsee-card">
+        <div class="mustsee-img-wrap">
+          <!-- PASTE image address for Uffizi Gallery here -->
+          <img src="" alt="Uffizi Gallery" onerror="this.style.display='none'" />
+          <span class="img-placeholder">Uffizi Gallery</span>
+        </div>
+        <div class="mustsee-body">
+          <div class="mustsee-label">Museo</div>
+          <div class="mustsee-name">Uffizi Gallery</div>
+          <div class="mustsee-desc">One of the greatest art museums in the world. Botticelli's Birth of Venus and Primavera alone justify the visit. Budget a minimum of 3 hours — the collection spans medieval through Renaissance and is relentlessly deep. Book online well in advance.</div>
+          <div class="dining-tags" style="margin-top: 12px;">
+            <span class="tag tag-food">Botticelli</span>
+            <span class="tag tag-food">Raphael</span>
+            <span class="tag tag-vibe">3+ hours</span>
+            <span class="tag tag-value">Book ahead</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mustsee-card">
+        <div class="mustsee-img-wrap">
+          <!-- PASTE image address for the Duomo here -->
+          <img src="" alt="Cattedrale di Santa Maria del Fiore" onerror="this.style.display='none'" />
+          <span class="img-placeholder">Il Duomo</span>
+        </div>
+        <div class="mustsee-body">
+          <div class="mustsee-label">Cattedrale</div>
+          <div class="mustsee-name">Il Duomo — Cattedrale di Santa Maria del Fiore</div>
+          <div class="mustsee-desc">Brunelleschi's dome is the defining achievement of the Renaissance and still the largest brick dome ever constructed. Climb it. The 463-step ascent puts you between the inner and outer shells with Vasari's frescoes looming overhead — an architectural experience unlike anything else.</div>
+          <div class="dining-tags" style="margin-top: 12px;">
+            <span class="tag tag-food">Brunelleschi's Dome</span>
+            <span class="tag tag-vibe">Climb the dome</span>
+            <span class="tag tag-value">Book ahead</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mustsee-card">
+        <div class="mustsee-img-wrap">
+          <!-- PASTE image address for Galleria dell'Accademia here -->
+          <img src="" alt="Galleria dell'Accademia" onerror="this.style.display='none'" />
+          <span class="img-placeholder">Galleria dell'Accademia</span>
+        </div>
+        <div class="mustsee-body">
+          <div class="mustsee-label">Galleria</div>
+          <div class="mustsee-name">Galleria dell'Accademia</div>
+          <div class="mustsee-desc">Home to Michelangelo's David — the original, 17 feet of white Carrara marble. No reproduction prepares you for the scale. Also houses his unfinished Prisoners series, which many argue are more moving than the David itself. Smaller museum, 90 minutes is sufficient.</div>
+          <div class="dining-tags" style="margin-top: 12px;">
+            <span class="tag tag-food">Michelangelo's David</span>
+            <span class="tag tag-food">The Prisoners</span>
+            <span class="tag tag-vibe">90 min</span>
+            <span class="tag tag-value">Book ahead</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Architecture ── -->
+  <section class="section" id="architecture">
+    <div class="section-label">For the AEC eye</div>
+    <h2 class="section-title">Architectural & Renaissance Landmarks</h2>
+    <p class="section-intro">Sites that offer genuine technical and spatial inspiration — proportional clarity, structural ingenuity, and 16th-century urban ambition.</p>
+
+    <div class="activity-list">
+      <div class="activity-item">
+        <div class="activity-dot dot-arch"></div>
+        <div>
+          <div class="activity-item-name">Basilica di Santo Spirito</div>
+          <div class="activity-item-desc">Brunelleschi's masterclass in Renaissance proportion and structural clarity. Study the nave columns and the way light is modulated through the space — it's a geometry lesson that still holds up. The piazza out front is perfect for Gustapizza later.</div>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="activity-dot dot-arch"></div>
+        <div>
+          <div class="activity-item-name">Ospedale degli Innocenti</div>
+          <div class="activity-item-desc">The first true example of Renaissance architecture. The museum documents the building's historical evolution in detail — an arc from prototype to legacy that any architect will find compelling.</div>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="activity-dot dot-arch"></div>
+        <div>
+          <div class="activity-item-name">The Vasari Corridor</div>
+          <div class="activity-item-desc">Even from the exterior, the way it threads above the Ponte Vecchio and connects Palazzo Vecchio to Pitti Palace is a feat of 16th-century urban planning worth studying. A resolved solution to a logistically impossible brief.</div>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="activity-dot dot-arch"></div>
+        <div>
+          <div class="activity-item-name">Laurentian Library (Biblioteca Medicea Laurenziana)</div>
+          <div class="activity-item-desc">Michelangelo's famous vestibule staircase is one of the earliest examples of Mannerist architecture — rules bent deliberately. The reading room is one of the most serene spaces in Florence.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Cycling ── -->
+  <section class="section" id="cycling">
+    <div class="section-label">On the bike</div>
+    <h2 class="section-title">Cycling & Outdoor Exploration</h2>
+    <p class="section-intro">Three routes ranging from a casual riverside spin to a serious Chianti weekend — all worth it.</p>
+
+    <div class="activity-list">
+      <div class="activity-item">
+        <div class="activity-dot dot-bike"></div>
+        <div>
+          <div class="activity-item-name">Fiesole Climb</div>
+          <div class="activity-item-desc">The classic local route. A steady ascent out of the city that rewards with the best panoramic view of the Florence skyline. Not brutal, but you'll earn it. Best done early morning before heat and traffic.</div>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="activity-dot dot-bike"></div>
+        <div>
+          <div class="activity-item-name">Parco delle Cascine</div>
+          <div class="activity-item-desc">The city's largest public park — flat, green, and strung along the Arno. Ideal for a shakeout ride or an easy morning spin before a full day of walking. A good way to orient yourself on the west side of the city.</div>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="activity-dot dot-bike"></div>
+        <div>
+          <div class="activity-item-name">Chianti Loop</div>
+          <div class="activity-item-desc">Head south into Greve in Chianti for rolling hills, vineyard views, and world-class scenery. A proper weekend-ride distance. Pair with a winery stop — this is what Tuscany looks like from the saddle.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="callout-label">BIKE RENTAL NOTE</div>
+      <div class="callout-body">Look for rental shops in the Santa Croce and Oltrarno districts that carry higher-end road bikes. Shops near Piazzale Michelangelo also cater to serious riders heading up to Fiesole.</div>
+    </div>
+  </section>
+
+  <!-- ── Culture ── -->
+  <section class="section" id="culture">
+    <div class="section-label">Homer to the Medici</div>
+    <h2 class="section-title">Classical Literature & History</h2>
+    <p class="section-intro">Florence holds rare collections that bridge the Renaissance and Antiquity — essential stops for anyone steeped in Homer and ancient history.</p>
+
+    <div class="activity-list">
+      <div class="activity-item">
+        <div class="activity-dot dot-lit"></div>
+        <div>
+          <div class="activity-item-name">National Archaeological Museum</div>
+          <div class="activity-item-desc">An incredible collection of Etruscan and Roman artifacts, including the Chimera of Arezzo — a bronze that stops you cold. The Egyptian section is an unexpected bonus. One of the most undervisited major museums in the city.</div>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="activity-dot dot-lit"></div>
+        <div>
+          <div class="activity-item-name">Laurentian Library (Biblioteca Medicea Laurenziana)</div>
+          <div class="activity-item-desc">Thousands of ancient manuscripts — a direct, physical connection to the history of Western literature. The reading room's relationship between architecture and scholarship is something you feel rather than just observe.</div>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="activity-dot dot-lit"></div>
+        <div>
+          <div class="activity-item-name">Palazzo Medici Riccardi — Chapel of the Magi</div>
+          <div class="activity-item-desc">Benozzo Gozzoli's frescoes offer a vivid look at how the Renaissance read and depicted historical and biblical narrative. Rich with symbolism. The Medici portraits embedded in the procession are unmistakable once you know where to look.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Craft ── -->
+  <section class="section" id="craft">
+    <div class="section-label">Precision & craftsmanship</div>
+    <h2 class="section-title">Modern Technical & Craft Spaces</h2>
+    <p class="section-intro">Where Italian craftsmanship meets the kind of visual sensibility and technical rigor that holds up across centuries.</p>
+
+    <div class="activity-list">
+      <div class="activity-item">
+        <div class="activity-dot dot-craft"></div>
+        <div>
+          <div class="activity-item-name">Officina Profumo-Farmaceutica di Santa Maria Novella</div>
+          <div class="activity-item-desc">One of the oldest pharmacies in the world. The branding, packaging, and interior design are a case study in how a centuries-old institution maintains visual authority. Worth a visit even if you buy nothing.</div>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="activity-dot dot-craft"></div>
+        <div>
+          <div class="activity-item-name">Scuola del Cuoio (School of Leather)</div>
+          <div class="activity-item-desc">Tucked behind the Basilica of Santa Croce — you can watch artisans working in real time. Traditional technical skill in a live professional environment. The quality of the goods is evident immediately; this is not tourist leather.</div>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="activity-dot dot-craft"></div>
+        <div>
+          <div class="activity-item-name">Museo Galileo</div>
+          <div class="activity-item-desc">Early scientific instruments, maps, telescopes, and mechanical devices representing precision work at the edge of what was technically possible. Essential for anyone in the AEC world — this is where rigorous measurement culture was built.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Tips ── -->
+  <section class="section" id="tips">
+    <div class="section-label">Before you go</div>
+    <h2 class="section-title">Field Notes</h2>
+    <p class="section-intro">Practical observations for getting the most out of the city.</p>
+
+    <div class="tips-grid">
+      <div class="tip-card">
+        <div class="tip-number">01</div>
+        <div class="tip-title">Coperto is normal</div>
+        <div class="tip-body">Sit-down restaurants add a small cover charge (coperto) of €1.50–€3 per person. Factor it into your €20 budget — it's not a service charge, it's tradition.</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-number">02</div>
+        <div class="tip-title">Cross the river</div>
+        <div class="tip-body">The Oltrarno district is calmer, less touristy, and home to Gustapizza and Santo Spirito. A 10-minute walk from the Duomo and worth every step.</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-number">03</div>
+        <div class="tip-title">Markets are for eating</div>
+        <div class="tip-body">Mercato Centrale and Sant'Ambrogio are not just photo stops — Trattoria Da Rocco lives inside Sant'Ambrogio. Arrive by noon for the best selection.</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-number">04</div>
+        <div class="tip-title">Ride at dawn</div>
+        <div class="tip-body">The Fiesole climb is best before 8am — cooler, quieter, and you get the skyline with the morning light instead of noon glare.</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-number">05</div>
+        <div class="tip-title">Book the Laurentian</div>
+        <div class="tip-body">The Biblioteca Medicea Laurenziana has limited timed entry. Reserve in advance — it's the one queue worth skipping entirely.</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-number">06</div>
+        <div class="tip-title">House wine is the move</div>
+        <div class="tip-body">At Trattoria Da Rocco and similar spots, order the carafe of house wine (vino della casa). It's good, it's €4–€5, and it's what the locals drink.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="footer-strip">
+    <div class="footer-logo">Firenze</div>
+    <p>FLORENCE PROJECT · 2026 · CURATED FIELD GUIDE</p>
+  </footer>
+
+  <script>
+    function showSection(id, btn) {
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('visible'));
+      document.querySelectorAll('.nav-pill').forEach(p => p.classList.remove('active'));
+      document.getElementById(id).classList.add('visible');
+      btn.classList.add('active');
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  </script>
+
+</body>
+</html>
